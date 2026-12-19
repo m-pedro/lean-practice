@@ -1,3 +1,4 @@
+import LeanPractice.Ex00_Beginners
 import LeanPractice.Ex01_Basics
 import LeanPractice.Ex02_Propositions
 import LeanPractice.Ex03_Induction
